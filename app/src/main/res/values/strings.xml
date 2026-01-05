@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Student Manager</string>
+    <string name="add_student">Add Student</string>
+    <string name="edit_student">Edit Student</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_course">Course</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Phone</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_student">Delete Student</string>
+    <string name="confirm_delete">Are you sure you want to delete %1$s?</string>
+    <string name="no_students">No students yet</string>
+    <string name="tap_to_add">Tap + to add your first student</string>
+</resources>

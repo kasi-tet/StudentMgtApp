@@ -1,0 +1,12 @@
+<!-- res/values/styles.xml -->
+<resources>
+    <style name="StudentTitleText" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="StudentButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_margin">8dp</item>
+    </style>
+
+</resources>
